@@ -1,0 +1,50 @@
+{
+  "source_inventory": "/home/workdir/attachments/full_inventory.json",
+  "total_image_files": 18471,
+  "canonical_candidate_pages": 18306,
+  "surplus_duplicate_rows": 165,
+  "basename_duplicate_groups": 165,
+  "page_conflict_rows": 2,
+  "quarantine_rows": 1,
+  "unknown_book_rows": 0,
+  "unique_book_ids": 64,
+  "unknown_book_id_present": false,
+  "by_root": {
+    "images": 18471
+  },
+  "by_city_canonical": {
+    "Maputo": 7286,
+    "Beira": 3644,
+    "Nampula": 7376
+  },
+  "by_decade_canonical": {
+    "1970s": 5467,
+    "1980s": 2675,
+    "1990s": 2869,
+    "2000s": 3203,
+    "2010s": 2886,
+    "1960s": 1105,
+    "1930s": 34,
+    "1940s": 67
+  },
+  "by_scan_tier": {
+    "standard": 17597,
+    "high_res": 873,
+    "corrupt": 1
+  },
+  "xml_sidecar_yes": 18470,
+  "bytes_total": 13550590306,
+  "bytes_canonical": 13188848887,
+  "note": "SHA-256 not present in tree inventory; run hash_corpus.py on disk for true dedupe.",
+  "outputs": {
+    "inventory_pages": "data/canonical/inventory_pages.csv",
+    "duplicate_review": "data/canonical/duplicate_review.csv",
+    "page_conflicts": "data/canonical/page_conflicts.csv",
+    "quarantine": "data/canonical/quarantine.csv",
+    "books_summary": "data/canonical/books_summary.csv"
+  }
+}
+
+Wrote data/canonical/inventory_pages.csv (18471 rows)
+Canonical candidates: 18306
+Books: 64 (UNKNOWN pages=0)

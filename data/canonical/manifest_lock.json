@@ -1,0 +1,27 @@
+{
+  "locked_at": "2026-12-03T09:03:29.971795+00:00",
+  "source_hashed": "validoc-ai-3.1/data/canonical/inventory_pages_hashed.csv",
+  "input_rows": 18471,
+  "unique_sha256": 18306,
+  "canonical_pages": 18306,
+  "sha_groups_with_multiple_paths": 164,
+  "surplus_path_rows_same_sha": 164,
+  "missing_sha_rows": 1,
+  "page_conflict_rows": 0,
+  "page_conflict_pairs": 0,
+  "quarantine_rows": 2,
+  "books": 64,
+  "by_city": {
+    "Maputo": 7286,
+    "Beira": 3644,
+    "Nampula": 7376
+  },
+  "outputs": {
+    "inventory_canonical": "validoc-ai-3.1/data/canonical/inventory_canonical.csv",
+    "sha_duplicate_groups": "validoc-ai-3.1/data/canonical/sha_duplicate_groups.csv",
+    "page_conflicts_sha": "validoc-ai-3.1/data/canonical/page_conflicts_sha.csv",
+    "quarantine_final": "validoc-ai-3.1/data/canonical/quarantine_final.csv",
+    "books_summary_canonical": "validoc-ai-3.1/data/canonical/books_summary_canonical.csv"
+  },
+  "note": "Canonical = one path per SHA-256. Resolve page_conflicts_sha before gold freeze."
+}

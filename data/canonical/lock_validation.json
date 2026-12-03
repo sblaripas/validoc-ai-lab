@@ -1,0 +1,17 @@
+{
+  "ok": true,
+  "errors": [],
+  "warnings": [],
+  "lock": {
+    "canonical_pages": 18306,
+    "unique_sha256": 18306,
+    "books": 64,
+    "locked_at": "2026-12-03T09:03:29.971795+00:00"
+  },
+  "inventory_rows": 18306,
+  "missing_files": 0,
+  "missing_sample": [],
+  "rehash_checked": 50,
+  "rehash_mismatches": 0,
+  "rehash_mismatch_sample": []
+}

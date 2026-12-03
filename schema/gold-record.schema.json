@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://validoc.local/schema/gold-record.schema.json",
+  "title": "ValiDoc gold page record",
+  "type": "object",
+  "required": ["path", "fields", "frozen_at"],
+  "properties": {
+    "path": { "type": "string" },
+    "sha256": { "type": "string" },
+    "book_id": { "type": "string" },
+    "city": { "type": "string" },
+    "year": { "type": "string" },
+    "page": { "type": "string" },
+    "reviewer": { "type": "string" },
+    "notes": { "type": "string" },
+    "frozen_at": { "type": "string", "format": "date-time" },
+    "fields": {
+      "type": "object",
+      "required": [
+        "numero_assento",
+        "nomes_registando",
+        "apelido_registando",
+        "sexo",
+        "data_nascimento",
+        "local_nascimento",
+        "distrito",
+        "nome_completo_pai",
+        "nome_completo_mae",
+        "data_registo",
+        "conservador_notario"
+      ],
+      "additionalProperties": { "type": "string" }
+    }
+  }
+}
